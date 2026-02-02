@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Uma coisinha pra você 💕</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        width: 300px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        animation: aparecer 1.2s ease;
+    }
+
+    h1 {
+        color: #ff5fa2;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #555;
+        font-size: 16px;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 20px;
+        background: #ff5fa2;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(255,95,162,0.4);
+    }
+
+    .heart {
+        font-size: 40px;
+        margin-top: 15px;
+        animation: pulsar 1.2s infinite;
+    }
+
+    @keyframes pulsar {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes aparecer {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+</head>
+<body>
+
+
+<div class="card">
+    <h1>Oiii, Amanda 🌸</h1>
+    <p>Eu fiz isso só pra te arrancar um sorrisinho.</p>
+    <button onclick="mostrar()">Clica aqui 💌</button>
+    <div id="mensagem"></div>
+</div>
+
+<script>
+function mostrar() {
+    document.getElementById("mensagem").innerHTML = `
+        <p>sua beleza encanta, sua presença acalma a alma💕</p>
+        <div class="heart">💖</div>
+    `;
+}
+</script>
+
+</body>
+</html>
